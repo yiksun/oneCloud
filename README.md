@@ -1,3 +1,5 @@
+
+
 # oneCloud
 oneCloud built with armbian
 
@@ -42,7 +44,7 @@ root@onecloud:~# blkid
 ...
 ```
 
-格式化硬盘为ext4格式: `mkfs.ext4 /dev/sda1`
+格式化硬盘为ext4格式: `mkfs.ext4 /dev/sdb1`
 
 挂载硬盘: `mount UUID="1f98824c-0f5d-456a-9df7-d24e81d9a8a6"`或`mount /dev/sdb1`
 
